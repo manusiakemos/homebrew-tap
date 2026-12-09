@@ -3,9 +3,9 @@
 cask "tabalong-nettools" do
   arch arm: "aarch64", intel: "x64"
 
-  version "0.1.0"
-  sha256 arm:   "35efe4548c3fa3147049260c73c082fbd0f7ebf6c7878f56601e298539e0801b",
-         intel: "c02ee7bbe32e3d06f144bc979dab404dd65f2110a148ad6743d170ff3efc118d"
+  version "0.1.1"
+  sha256 arm:   "94bf5c01d57d603072e84dd8b5b8d35d8eaebbd88d60965dd7e6a306ff120d48",
+         intel: "cd4a54936432cf047216a622ce519df8c942e1ea70aa07e74266c2e3fa814e9a"
 
   url "https://github.com/manusiakemos/tabalong-nettools/releases/download/v#{version}/Tabalong.NetTools_#{version}_#{arch}.dmg"
   name "Tabalong NetTools"
